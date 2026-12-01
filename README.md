@@ -1,13 +1,12 @@
-
-East Harford , Connecticut 06108 |
-(484) 123-4567 |
+Richard Zigah 
+East Harford , Connecticut 06108 ||
 ricahrdzigah@uconn.edu
  
 
  
 ## About Me 
  
-I am currently a Geographic Information Science and Communication student at the University of Connecticut. I am very passionate about 
+I am currently a Geographic Information Science  student at the University of Connecticut. I am very passionate about 
 GIS, spatial data analysis, sustainability, and urban planning. After college, i will like woork in the work for of where GIS is used to scale business mostly in the insurance firms  
 
 ## Education 
